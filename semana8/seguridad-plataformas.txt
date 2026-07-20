@@ -1,0 +1,5 @@
+1. Activar la autenticación de dos factores para los administradores.
+2. Realizar copias de seguridad de la información de forma periódica.
+3. Mantener la plataforma y sus aplicaciones siempre actualizadas.
+4. Capacitar a los usuarios para reconocer intentos de phishing y fraudes digitales.
+5. Cerrar las sesiones que permanezcan inactivas durante un tiempo determinado.
